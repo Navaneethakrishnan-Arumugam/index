@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navaneethakrishan Arumugam - LiDAR Meta Reviewer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        
+        .header-content h1 {
+            font-size: 2.5em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .title {
+            font-size: 1.3em;
+            color: #764ba2;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #555;
+        }
+        
+        .contact-item a {
+            color: #667eea;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-item a:hover {
+            color: #764ba2;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 15px;
+            padding: 35px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+        
+        .section-title {
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #764ba2;
+        }
+        
+        .summary {
+            font-size: 1.1em;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .skill-category {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .skill-category h3 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        
+        .skill-category ul {
+            list-style: none;
+        }
+        
+        .skill-category li {
+            padding: 6px 0;
+            color: #555;
+        }
+        
+        .skill-category li:before {
+            content: "▹ ";
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .experience-item {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #764ba2;
+        }
+        
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .experience-title {
+            font-size: 1.3em;
+            color: #667eea;
+            font-weight: 600;
+        }
+        
+        .experience-company {
+            font-size: 1.1em;
+            color: #764ba2;
+            font-weight: 500;
+        }
+        
+        .experience-date {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .experience-item ul {
+            margin-left: 20px;
+            color: #555;
+        }
+        
+        .experience-item li {
+            margin-bottom: 8px;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .metric-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .metric-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .metric-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        .target-roles {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .role-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-weight: 500;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+        
+        .cta-section {
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+        
+        .cta-section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+        
+        .cta-button {
+            background: white;
+            color: #667eea;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2em;
+            }
+            
+            .experience-header {
+                flex-direction: column;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .print-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #764ba2;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            border: none;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            transition: all 0.3s;
+        }
+        
+        .print-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .print-button, .cta-section {
+                display: none;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>Navaneethakrishan Arumugam</h1>
+                <p class="title">LiDAR Data Annotation Meta Reviewer – Autonomous Vehicle & ADAS</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        📍 Karur, Tamil Nadu, India
+                    </div>
+                    <div class="contact-item">
+                        📞 <a href="tel:+919600883408">+91 96008 83408</a>
+                    </div>
+                    <div class="contact-item">
+                        ✉️ <a href="mailto:ankrishnankrish@gmail.com">ankrishnankrish@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        💼 <a href="https://linkedin.com/in/navaneethakrishnan1226" target="_blank">LinkedIn Profile</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="section">
+            <h2 class="section-title">Professional Summary</h2>
+            <p class="summary">
+                Experienced LiDAR Data Annotation Meta Reviewer specializing in quality auditing, reviewer validation, and guideline enforcement for large-scale Autonomous Vehicle (AV) and ADAS datasets. Proven ability to evaluate reviewer performance, ensure annotation consistency across teams, and maintain 98–99% dataset accuracy for production-ready ML pipelines. Strong expertise in identifying systemic errors, refining workflows, and driving continuous quality improvements.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Key Performance Metrics</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">98-99%</div>
+                    <div class="metric-label">Dataset Accuracy</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">&lt;1%</div>
+                    <div class="metric-label">Critical Error Leakage</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">1500-2000</div>
+                    <div class="metric-label">Frames/Day Review</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">5-8</div>
+                    <div class="metric-label">Datasets/Week Validated</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">35-45%</div>
+                    <div class="metric-label">Defect Reduction</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Core Competencies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Quality Assurance & Review</h3>
+                    <ul>
+                        <li>LiDAR Meta Review & QA Auditing</li>
+                        <li>Reviewer Performance Evaluation</li>
+                        <li>Multi-Level QA Management</li>
+                        <li>Error Pattern Analysis</li>
+                        <li>Cross-Team Calibration</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical Expertise</h3>
+                    <ul>
+                        <li>3D Point Cloud Validation</li>
+                        <li>Cuboids & Bounding Boxes</li>
+                        <li>Multi-Frame Sequence Analysis</li>
+                        <li>Classification Accuracy</li>
+                        <li>AV/ADAS Safety-Critical Data</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Process Optimization</h3>
+                    <ul>
+                        <li>Guideline Enforcement</li>
+                        <li>Workflow Refinement</li>
+                        <li>Root Cause Detection</li>
+                        <li>Inter-Annotator Agreement</li>
+                        <li>Productivity Metrics Tracking</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <ul>
+                        <li>Deepen AI</li>
+                        <li>Segments.ai</li>
+                        <li>Amazon SageMaker Ground Truth</li>
+                        <li>Slack</li>
+                        <li>Excel / Google Sheets</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Professional Experience</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="experience-title">LiDAR Data Annotation Meta Reviewer</div>
+                        <div class="experience-company">Indium — Remote</div>
+                    </div>
+                    <div class="experience-date">Nov 2025 – Present</div>
+                </div>
+                <ul>
+                    <li>Performed meta-level QA reviews on annotated and reviewer-approved LiDAR datasets before final client delivery</li>
+                    <li>Evaluated reviewer decisions, ensuring consistency across multiple QA layers</li>
+                    <li>Audited complex 3D cuboids and bounding boxes across multi-frame LiDAR sequences</li>
+                    <li>Maintained 98.5–99% dataset accuracy with &lt;1% critical error leakage</li>
+                    <li>Identified systemic annotation and reviewer errors, driving process improvements that reduced defects by 35–45%</li>
+                    <li>Conducted calibration sessions with QA reviewers and annotators to align on guidelines</li>
+                    <li>Created QA reports, dashboards, and feedback loops for continuous quality improvement</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="experience-title">Senior LiDAR Data Annotator</div>
+                        <div class="experience-company">Objectways Technologies — Onsite</div>
+                    </div>
+                    <div class="experience-date">Aug 2022 – Nov 2025</div>
+                </div>
+                <ul>
+                    <li>Annotated high-complexity LiDAR datasets for AV and ADAS use cases</li>
+                    <li>Delivered 2500+ frames/day while maintaining 98%+ accuracy</li>
+                    <li>Specialized in cuboid fitting precision, orientation alignment, and class consistency</li>
+                    <li>Supported QA teams by flagging recurring annotation issues and proposing fixes</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="experience-title">BSc (Computer Science)</div>
+                        <div class="experience-company">Bharathidasan University</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Target Roles</h2>
+            <div class="target-roles">
+                <div class="role-badge">LiDAR Meta Reviewer</div>
+                <div class="role-badge">LiDAR QA Specialist</div>
+                <div class="role-badge">AV/ADAS Data Quality Analyst</div>
+                <div class="role-badge">Senior Reviewer</div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Let's Connect!</h2>
+            <p style="font-size: 1.2em; margin-bottom: 10px;">Ready to discuss how I can contribute to your AV/ADAS data quality initiatives</p>
+            <div class="cta-buttons">
+                <a href="mailto:ankrishnankrish@gmail.com" class="cta-button">📧 Email Me</a>
+                <a href="https://linkedin.com/in/navaneethakrishnan1226" target="_blank" class="cta-button">💼 LinkedIn</a>
+                <a href="tel:+919600883408" class="cta-button">📞 Call Me</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Navaneethakrishan Arumugam. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <button class="print-button" onclick="window.print()">🖨️ Download PDF</button>
+</body>
+</html>
